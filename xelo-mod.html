@@ -1,169 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xelo Mod - Xelo Client</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9839339495400750"
-     crossorigin="anonymous"></script>
-     <script type='text/javascript' src='//pl27806775.revenuecpmgate.com/3c/fd/37/3cfd376a84119ee18ac875236bbed90c.js'></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xelo Mod — standalone native module for Minecraft Bedrock</title>
+  <meta name="description" content="Xelo Mod is the core native module that powers Xelo Client — a standalone library for Minecraft Bedrock projects and modloaders.">
+  <meta name="theme-color" content="#070707">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1.5' y='1.5' width='21' height='21' rx='6' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M8 8l8 8M16 8l-8 8' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav id="navbar">
-        <div class="nav-container">
-            <div class="logo"><a href="index.html">Xelo Client</a></div>
-            
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="lite.html">Xelo Lite</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="download.html">Download</a></li>
-                <li><a href="donate.html">Donate</a></li>
-                <li><a href="https://github.com/Xelo-Client" target="_blank">GitHub</a></li>
-                <li><a href="https://discord.gg/5cAhBna4WS" target="_blank">Discord</a></li>
-            </ul>
-
-            <button class="mobile-menu-btn" id="mobileMenuBtn">
-                <span class="material-icons">menu</span>
-            </button>
-        </div>
+  <header class="nav" id="nav">
+    <a class="brand" href="index.html" aria-label="Xelo Client home">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" stroke="currentColor" stroke-width="1.8"/><path d="M8 8l8 8M16 8l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Xelo Client</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="lite.html">Xelo Lite</a>
+      <a href="xelo-mod.html" class="active">Xelo Mod</a>
+      <a href="download.html">Download</a>
+      <a href="donate.html">Donate</a>
+      <a href="https://github.com/Xelo-Client" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://discord.gg/5cAhBna4WS" target="_blank" rel="noopener">Discord</a>
     </nav>
+    <a class="btn btn-small" href="download.html">Download</a>
+    <button class="menu" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
+  </header>
 
-    <!-- Mobile Drawer -->
-    <div class="mobile-drawer" id="mobileDrawer">
-        <div class="drawer-content">
-            <div class="drawer-header">
-                <div class="logo">Xelo Client</div>
-                <button class="close-btn" id="closeDrawer"><span class="material-icons">close</span></button>
-            </div>
-            <ul class="drawer-nav">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="lite.html">Xelo Lite</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="download.html">Download</a></li>
-                <li><a href="donate.html">Donate</a></li>
-                <li><a href="https://github.com/Xelo-Client" target="_blank">GitHub</a></li>
-                <li><a href="https://discord.gg/5cAhBna4WS" target="_blank">Discord</a></li>
-            </ul>
+  <!-- Hero -->
+  <section class="hero hero--compact">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="tag"><span class="dot"></span>Standalone module</span>
+        <h1>Xelo <em>Mod</em>.</h1>
+        <p class="lead">The core native module that powers Xelo Client — a standalone library you can integrate into other Minecraft Bedrock projects and modloaders.</p>
+        <div class="actions">
+          <a class="btn" href="download.html">Download module</a>
+          <a class="btn btn-glass" href="#documentation">View documentation</a>
         </div>
+        <ul class="chips">
+          <li>Native C++ core</li>
+          <li>Modular architecture</li>
+          <li>Android / ARM optimised</li>
+        </ul>
+      </div>
     </div>
-    <div class="drawer-overlay" id="drawerOverlay"></div>
+  </section>
 
-<script type="text/javascript">
-	atOptions = {
-		'key' : '4fb3318ce4f3ad50817375d9eac18917',
-		'format' : 'iframe',
-		'height' : 60,
-		'width' : 468,
-		'params' : {}
-	};
-</script>
-<script type="text/javascript" src="//www.highperformanceformat.com/4fb3318ce4f3ad50817375d9eac18917/invoke.js"></script>
-    <!-- Hero Section -->
-    <section class="hero mod-hero">
-        <div class="hero-content">
-            <script async="async" data-cfasync="false" src="//pl27808078.revenuecpmgate.com/382be2b6c97d716ff99420a9ce686873/invoke.js"></script>
-<div id="container-382be2b6c97d716ff99420a9ce686873"></div>
-            <div class="hero-badge animate-fade-in-down">Standalone Module</div>
-            <h1 class="animate-fade-in-up">Xelo Mod</h1>
-            <p class="animate-fade-in-up delay-1">The core .so module that powers Xelo Client. A standalone native library that can be integrated into other Minecraft Bedrock Edition projects and modloaders.</p>
-            <div class="cta-buttons animate-fade-in-up delay-2">
-                <a href="download.html" class="btn btn-primary">Download Module</a>
-                <a href="#documentation" class="btn btn-secondary">View Documentation</a>
-            </div>
-        </div>
-    </section>
+  <!-- Capabilities -->
+  <section id="features" class="section">
+    <div class="head reveal">
+      <h2>Xelo Mod capabilities</h2>
+      <p>What the native module brings to your project.</p>
+    </div>
+    <div class="grid">
+      <article class="card glass reveal">
+        <h3>Native performance</h3>
+        <p>A compiled C++ module with low-level access to Minecraft's engine for maximum speed and efficiency.</p>
+      </article>
+      <article class="card glass reveal d1">
+        <h3>Modular design</h3>
+        <p>A clean architecture that drops into existing projects or works as the foundation for new clients.</p>
+      </article>
+      <article class="card glass reveal d2">
+        <h3>Core features</h3>
+        <p>The essential game modifications, performance optimisations and systems used by Xelo Client.</p>
+      </article>
+      <article class="card glass reveal">
+        <h3>Android optimised</h3>
+        <p>Built specifically for Android on ARM, with efficient memory management and minimal overhead.</p>
+      </article>
+      <article class="card glass reveal d1">
+        <h3>Secure integration</h3>
+        <p>Careful hooking mechanisms that keep game stability intact and stay clear of anti-cheat systems.</p>
+      </article>
+      <article class="card glass reveal d2">
+        <h3>Developer friendly</h3>
+        <p>Straightforward APIs and examples for developers who want to integrate or extend the module.</p>
+      </article>
+    </div>
+  </section>
 
-    <!-- Features Section -->
-    <section id="features" class="features">
-        <h2>Xelo Mod Capabilities</h2>
-        <div class="features-grid">
-            <div class="feature-card">
-                <span class="material-icons">memory</span>
-                <h3>Native Performance</h3>
-                <p>Compiled C++ module that provides low-level access to Minecraft's engine for maximum performance and efficiency.</p>
-            </div>
-            <div class="feature-card">
-                <span class="material-icons">extension</span>
-                <h3>Modular Design</h3>
-                <p>Clean, modular architecture that can be easily integrated into existing projects or used as a foundation for new clients.</p>
-            </div>
-            <div class="feature-card">
-                <span class="material-icons">star</span>
-                <h3>Core Features</h3>
-                <p>Includes essential game modifications, performance optimizations, and advanced features used in Xelo Client.</p>
-            </div>
-            <div class="feature-card">
-                <span class="material-icons">smartphone</span>
-                <h3>Android Optimized</h3>
-                <p>Specifically optimized for Android devices with ARM architecture Donate and efficient memory management.</p>
-            </div>
-            <div class="feature-card">
-                <span class="material-icons">security</span>
-                <h3>Secure Integration</h3>
-                <p>Safe hooking mechanisms that don't compromise game stability or trigger anti-cheat systems.</p>
-            </div>
-            <div class="feature-card">
-                <span class="material-icons">code</span>
-                <h3>Developer Friendly</h3>
-                <p>Comprehensive API documentation and examples for developers who want to integrate or extend the module.</p>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Documentation Section -->
-    <section id="documentation" class="documentation">
-        <div class="docs-container">
-            <h2>Integration Guide</h2>
-            <div class="docs-grid">
-                <div class="doc-card">
-                    <h3>Quick Start</h3>
-                    <p>Get started with Xelo Mod integration in your project.</p>
-                    <div class="code-snippet">
-                        <code>
-// Load the Xelo Mod library<br>
-    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+  <!-- Documentation -->
+  <section id="documentation" class="section">
+    <div class="head reveal">
+      <h2>Integration guide</h2>
+      <p>Load the module and start hooking in minutes.</p>
+    </div>
+    <div class="docs-grid">
+      <div class="doc-card glass reveal">
+        <h3>Quick start</h3>
+        <p>Load the Xelo Mod library from your loader.</p>
+        <div class="code-snippet">// Load the Xelo Mod library
+invoke-static {v0}, Ljava/lang/System;-&gt;loadLibrary(Ljava/lang/String;)V
 
-    const-string v0, "mtbinloader2"
-                        </code>
-                    </div>
-                </div>
-                <div class="doc-card">
-                    <h3>Advanced Usage</h3>
-                    <p>Advanced features and configuration options for power users.</p>
-                    <ul>
-                        <li><span class="material-icons">arrow_right</span> Custom hook implementations</li>
-                        <li><span class="material-icons">arrow_right</span> Memory management</li>
-                        <li><span class="material-icons">arrow_right</span> Event handling systems</li>
-                        <li><span class="material-icons">arrow_right</span> Performance tuning</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+const-string v0, "mtbinloader2"</div>
+      </div>
+      <div class="doc-card glass reveal d1">
+        <h3>Advanced usage</h3>
+        <p>Take it further with these building blocks.</p>
+        <ul>
+          <li>Custom hook implementations</li>
+          <li>Memory management</li>
+          <li>Event handling systems</li>
+          <li>Performance tuning</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="index.html">Home</a>
-                <a href="lite.html">Xelo Lite</a>
-                <a href="download.html">Download</a>
-                <a href="https://listwr.com/live-privacy-policy&token=a702f9db112c20afd7027682f78619cf97fa41f5">Privacy Policy</a>
-                <a href="mailto:origin8493@gmail.com">Contact</a>
-                <a href="donate.html">Donate</a>
-                <a href="https://github.com/Xelo-Client" target="_blank">GitHub</a>
-                <a href="https://discord.gg/5cAhBna4WS" target="_blank">Discord</a>
-            </div>
-            <div class="copyright">
-                <p>© 2025 Xelo Client. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+  <!-- CTA -->
+  <section class="section">
+    <div class="card glass wide reveal" style="text-align:center; padding:44px 24px;">
+      <h3 style="font-size:clamp(24px,3vw,34px); margin-bottom:10px;">Build on Xelo Mod</h3>
+      <p style="max-width:44em; margin:0 auto 24px;">Grab the module and ship your own Bedrock client, or just run Xelo Client and get everything out of the box.</p>
+      <div class="actions" style="justify-content:center; margin-top:0;">
+        <a class="btn" href="download.html">Download module</a>
+        <a class="btn btn-glass" href="index.html">Get Xelo Client</a>
+      </div>
+    </div>
+  </section>
 
-    <script src="script.js" defer></script>
+  <footer>
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" stroke="currentColor" stroke-width="1.8"/><path d="M8 8l8 8M16 8l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Xelo Client</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="lite.html">Xelo Lite</a>
+      <a href="download.html">Download</a>
+      <a href="donate.html">Donate</a>
+      <a href="https://listwr.com/live-privacy-policy&amp;token=a702f9db112c20afd7027682f78619cf97fa41f5">Privacy Policy</a>
+      <a href="mailto:origin8493@gmail.com">Contact</a>
+    </nav>
+    <p>© 2025 Xelo Client. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
