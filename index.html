@@ -1,149 +1,224 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xelo Client</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9839339495400750"
-     crossorigin="anonymous"></script>
-     <script type='text/javascript' src='//pl27806775.revenuecpmgate.com/3c/fd/37/3cfd376a84119ee18ac875236bbed90c.js'></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xelo Client — Open-source Minecraft Bedrock client for Android</title>
+  <meta name="description" content="Xelo Client is the open-source Minecraft Bedrock client for Android. Enhanced performance, 50+ modules, custom HUD and a liquid-glass UI.">
+  <meta name="theme-color" content="#070707">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1.5' y='1.5' width='21' height='21' rx='6' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M8 8l8 8M16 8l-8 8' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.className += ' js';</script>
 </head>
-<body id="home-page">
-    <!-- Navigation -->
-    <nav id="navbar">
-        <div class="nav-container">
-            <div class="logo">Xelo Client</div>
-            
-            <ul class="nav-links">
-                <li><a href="#features">Features</a></li>
-                <li><a href="lite.html">Xelo Lite</a></li>
-                <li><a href="xelo-mod.html">Xelo Mod</a></li>
-                <li><a href="download.html">Download</a></li>
-                <li><a href="donate.html">Donate</a></li>
-                <li><a href="https://github.com/Xelo-Client" target="_blank">GitHub</a></li>
-                <li><a href="https://discord.gg/5cAhBna4WS" target="_blank">Discord</a></li>
-            </ul>
-
-            <button class="mobile-menu-btn" id="mobileMenuBtn">
-                <span class="material-icons">menu</span>
-            </button>
-        </div>
+<body>
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a class="brand" href="index.html" aria-label="Xelo Client home">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" stroke="currentColor" stroke-width="1.8"/><path d="M8 8l8 8M16 8l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Xelo Client</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="lite.html">Xelo Lite</a>
+      <a href="xelo-mod.html">Xelo Mod</a>
+      <a href="download.html">Download</a>
+      <a href="donate.html">Donate</a>
+      <a href="https://github.com/Xelo-Client" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://discord.gg/5cAhBna4WS" target="_blank" rel="noopener">Discord</a>
     </nav>
+    <a class="btn btn-small" href="download.html">Download</a>
+    <button class="menu" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
+  </header>
 
-    <!-- Mobile Drawer -->
-    <div class="mobile-drawer" id="mobileDrawer">
-        <div class="drawer-content">
-            <div class="drawer-header">
-                <div class="logo">Xelo Client</div>
-                <button class="close-btn" id="closeDrawer"><span class="material-icons">close</span></button>
-            </div>
-            <ul class="drawer-nav">
-                <li><a href="#features">Features</a></li>
-                <li><a href="lite.html">Xelo Lite</a></li>
-                <li><a href="xelo-mod.html">Xelo Mod</a></li>
-                <li><a href="download.html">Download</a></li>
-                                <li><a href="donate.html">Donate</a></li>
-                <li><a href="https://github.com/Xelo-Client" target="_blank">GitHub</a></li>
-                <li><a href="https://discord.gg/5cAhBna4WS" target="_blank">Discord</a></li>
-            </ul>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="tag"><span class="dot"></span>Open-source Minecraft Bedrock client</span>
+        <h1>The ultimate <em>Bedrock</em> experience.</h1>
+        <p class="lead">Xelo Client brings enhanced performance, 50+ modules and a liquid-glass UI to Minecraft Bedrock on Android — all in one free, open-source package.</p>
+        <div class="actions">
+          <a class="btn" href="download.html">
+            Download now
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+          </a>
+          <a class="btn btn-glass" href="#features">Explore features</a>
         </div>
+        <ul class="chips">
+          <li>One-click install</li>
+          <li>50+ modules</li>
+          <li>Custom HUD &amp; configs</li>
+          <li>Active community</li>
+        </ul>
+      </div>
+      <figure class="hero-shot glass">
+        <img src="Screenshot_2025-07-31-16-47-31-036_com.origin.launcher-edit.jpg" alt="The Xelo Client launcher home screen with Play, Packs and Worlds">
+      </figure>
     </div>
-    <div class="drawer-overlay" id="drawerOverlay"></div>
+  </section>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1 class="animate-fade-in-up">Xelo Client</h1>
-            <p class="animate-fade-in-up delay-1">The ultimate Open-Source Minecraft Bedrock Edition Android experience. Enhanced performance, advanced features, and seamless gameplay.</p>
-            <div class="cta-buttons animate-fade-in-up delay-2">
-                <a href="download.html" class="btn btn-primary">Download Now</a>
-                <a href="#features" class="btn btn-secondary">Learn More</a>
-            </div>
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="head reveal">
+      <h2>Why choose Xelo?</h2>
+      <p>Everything below ships in the current build.</p>
+    </div>
+    <div class="grid">
+      <article class="card glass reveal">
+        <h3>Enhanced performance</h3>
+        <p>Optimised code and advanced rendering keep frame rates high and lag low, even on lower-end devices.</p>
+      </article>
+      <article class="card glass reveal d1">
+        <h3>50+ modules</h3>
+        <p>HUD, camera, visuals, world tools and more — each one toggleable from a menu of its own.</p>
+      </article>
+      <article class="card glass reveal d2">
+        <h3>Easy installation</h3>
+        <p>One-click install with automatic updates, so you always run the latest features and fixes.</p>
+      </article>
+      <article class="card glass reveal">
+        <h3>Community driven</h3>
+        <p>Built by the community, for the community. Updates ship regularly from real user feedback.</p>
+      </article>
+      <article class="card glass reveal d1">
+        <h3>Custom HUD &amp; configs</h3>
+        <p>Move every HUD element where you want it, then save and share your layout as a config code.</p>
+      </article>
+      <article class="card glass reveal d2">
+        <h3>Secure &amp; safe</h3>
+        <p>Clean, audited code with no data collection. Your device stays yours while you play.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Versions -->
+  <section class="section">
+    <div class="head reveal">
+      <h2>Latest releases</h2>
+      <p>Pick a build, or grab the latest for the newest features.</p>
+    </div>
+    <div class="versions">
+      <div class="ver glass reveal">
+        <span class="num">v1.5</span>
+        <span class="sub">Latest — performance, modules &amp; crash fixes</span>
+        <span class="state ok">Recommended</span>
+      </div>
+      <div class="ver glass reveal d1">
+        <span class="num">v1.4</span>
+        <span class="sub">New modules, themes and stability improvements</span>
+        <span class="state soon">Stable</span>
+      </div>
+      <div class="ver glass reveal d2">
+        <span class="num">v1.3</span>
+        <span class="sub">Full-featured build with Discord RPC</span>
+        <span class="state soon">Older</span>
+      </div>
+      <div class="ver glass reveal d3">
+        <span class="num">v1.2</span>
+        <span class="sub">The original standalone client</span>
+        <span class="state soon">Legacy</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section id="download" class="section">
+    <div class="head reveal">
+      <h2>Download</h2>
+      <p>Pick one. Use the full client if you're not sure.</p>
+    </div>
+    <div class="downloads">
+      <div class="dl glass reveal">
+        <div class="dl-top">
+          <span class="dl-app-icon">
+            <svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 5h3M12 18.5h.01"/></svg>
+          </span>
+          <div>
+            <h3>Xelo Client for Android</h3>
+            <p class="meta">Version 1.5 · APK · Free</p>
+          </div>
         </div>
-        <script>
-  atOptions = {
-    'key' : '9d9918d7c56fbb976aab50f0dd7d1126',
-    'format' : 'iframe',
-    'height' : 90,
-    'width' : 728,
-    'params' : {}
-  };
-</script>
-<script src="https://rungbeacon.com/9d9918d7c56fbb976aab50f0dd7d1126/invoke.js"></script>
-
-<script type="text/javascript" src="//www.highperformanceformat.com/4fb3318ce4f3ad50817375d9eac18917/invoke.js"></script>
-<script type="text/javascript">
-	atOptions = {
-		'key' : '88887c4593b2300bb3bb12675ebcf5fd',
-		'format' : 'iframe',
-		'height' : 300,
-		'width' : 160,
-		'params' : {}
-	};
-</script>
-<script type="text/javascript" src="//www.highperformanceformat.com/88887c4593b2300bb3bb12675ebcf5fd/invoke.js"></script>
-        <div class="hero-screenshot animate-fade-in-up delay-3">
-            <img src="Screenshot_2025-07-31-16-47-31-036_com.origin.launcher-edit.jpg" alt="Xelo Client Screenshot">
+        <ol>
+          <li>Download the APK on your phone and open it.</li>
+          <li>If Android asks, allow installs from your browser.</li>
+          <li>Open Xelo Client and play.</li>
+        </ol>
+        <a class="btn" href="https://linkpays.in/GxUVm">Download APK</a>
+        <p class="note">Had an older test build installed? Uninstall it first.</p>
+      </div>
+      <div class="dl glass reveal d1">
+        <div class="dl-top">
+          <span class="dl-app-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>
+          </span>
+          <div>
+            <h3>Xelo Lite texture pack</h3>
+            <p class="meta">Texture pack · .mcpack · Free</p>
+          </div>
         </div>
-        <script async="async" data-cfasync="false" src="//pl27808078.revenuecpmgate.com/382be2b6c97d716ff99420a9ce686873/invoke.js"></script>
-<div id="container-382be2b6c97d716ff99420a9ce686873"></div>
-    </section>
+        <ol>
+          <li>Download the pack on your phone.</li>
+          <li>Open it to import into Minecraft Bedrock.</li>
+          <li>Activate it under Global Resources.</li>
+        </ol>
+        <a class="btn btn-glass" href="lite.html">Get Xelo Lite</a>
+        <p class="note">For players who can't use the full client.</p>
+      </div>
+    </div>
+  </section>
 
-    <!-- Features Section -->
-    <section id="features" class="features">
-        <h2>Why Choose Xelo?</h2>
-        <div class="features-grid">
-            <div class="feature-card">
-                <span class="material-icons">speed</span>
-                <h3>Enhanced Performance</h3>
-                <p>Optimized code and advanced rendering techniques deliver smooth gameplay with improved frame rates and reduced lag, even on lower-end devices.</p>
-            </div>
-            <div class="feature-card">
-                <span class="material-icons">build</span>
-                <h3>Advanced Features</h3>
-                <p>Unlock powerful tools and utilities that enhance your Minecraft experience with features not available in the standard client.</p>
-            </div>
-            <div class="feature-card">
-                <span class="material-icons">get_app</span>
-                <h3>Easy Installation</h3>
-                <p>Simple one-click installation process with automatic updates ensures you always have the latest features and security improvements.</p>
-            </div>
-            <div class="feature-card">
-                <span class="material-icons">people</span>
-                <h3>Community Driven</h3>
-                <p>Built by the community, for the community. Regular updates based on user feedback and suggestions from our active player base.</p>
-            </div>
-            <div class="feature-card">
-                <span class="material-icons">devices</span>
-                <h3>Cross-Platform</h3>
-                <p>Works seamlessly across all supported MCPE platforms with consistent performance and feature parity.</p>
-            </div>
-            <div class="feature-card">
-                <span class="material-icons">security</span>
-                <h3>Secure & Safe</h3>
-                <p>Regular security audits and clean code ensure your device stays safe while enjoying enhanced gameplay features.</p>
-            </div>
-        </div>
-    </section>
+  <!-- FAQ -->
+  <section class="section faq">
+    <div class="head reveal">
+      <h2>FAQ</h2>
+      <p>Quick answers before you install.</p>
+    </div>
+    <details class="glass reveal">
+      <summary>Is Xelo Client free?</summary>
+      <p>Yes. Xelo Client is completely free and open-source. Donations are optional and help support development.</p>
+    </details>
+    <details class="glass reveal d1">
+      <summary>Which devices are supported?</summary>
+      <p>Xelo Client runs on Android devices that can install Minecraft Bedrock Edition. Performance varies with your hardware.</p>
+    </details>
+    <details class="glass reveal d2">
+      <summary>How do I install it?</summary>
+      <p>Download the APK, allow installs from your browser if prompted, then open Xelo Client and press Play.</p>
+    </details>
+    <details class="glass reveal d3">
+      <summary>Is it safe to use?</summary>
+      <p>Xelo Client is open-source and collects no personal data. As with any third-party client, use it at your own discretion on servers.</p>
+    </details>
+    <details class="glass reveal d4">
+      <summary>Where can I get help?</summary>
+      <p>Join our <a class="link" href="https://discord.gg/5cAhBna4WS" target="_blank" rel="noopener">Discord</a> — the community and developers are active there.</p>
+    </details>
+  </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="https://listwr.com/live-privacy-policy&token=a702f9db112c20afd7027682f78619cf97fa41f5">Privacy Policy</a>
-                <a href="donate.html">Support</a>
-                <a href="mailto:origin8493@gmail.com">Contact</a>
-                <a href="https://github.com/Xelo-Client" target="_blank">GitHub</a>
-                <a href="https://discord.gg/5cAhBna4WS" target="_blank">Discord</a>
-            </div>
-            <div class="copyright">
-                <p>© 2025 Xelo Client. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+  <!-- Footer -->
+  <footer>
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" stroke="currentColor" stroke-width="1.8"/><path d="M8 8l8 8M16 8l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Xelo Client</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="lite.html">Xelo Lite</a>
+      <a href="xelo-mod.html">Xelo Mod</a>
+      <a href="download.html">Download</a>
+      <a href="donate.html">Donate</a>
+      <a href="https://listwr.com/live-privacy-policy&amp;token=a702f9db112c20afd7027682f78619cf97fa41f5">Privacy Policy</a>
+      <a href="mailto:origin8493@gmail.com">Contact</a>
+    </nav>
+    <p>© 2025 Xelo Client. All rights reserved.</p>
+  </footer>
 
-<script src="script.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
